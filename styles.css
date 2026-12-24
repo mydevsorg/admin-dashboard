@@ -219,6 +219,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  box-shadow: 0px 1px 5px 3px rgb(0, 0, 0, 0.1);
 }
 
 .announcement p:first-child {
@@ -241,6 +242,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  box-shadow: 0px 1px 5px 3px rgb(0, 0, 0, 0.1);
 }
 
 .trend {
